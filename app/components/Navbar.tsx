@@ -15,6 +15,7 @@ import {
   BookOpen,
   Calendar,
   Phone,
+  type LucideIcon,
 } from "lucide-react";
 
 // Shared classes for Desktop Dropdown
@@ -26,8 +27,30 @@ const navLink =
 // Desktop close delay
 const CLOSE_DELAY = 150;
 
+// --- Discriminated union types for nav items ---
+type NavSubItem = {
+  label: string;
+  href: string;
+};
+
+type NavLinkItem = {
+  type: "link";
+  label: string;
+  href: string;
+  icon: LucideIcon;
+};
+
+type NavDropdownItem = {
+  type: "dropdown";
+  label: string;
+  icon: LucideIcon;
+  items: NavSubItem[];
+};
+
+type NavItem = NavLinkItem | NavDropdownItem;
+
 // Data structure for both Desktop and Mobile menus
-const navItems = [
+const navItems: NavItem[] = [
   { type: "link", label: "Home", href: "/", icon: Home },
   {
     type: "dropdown",
