@@ -22,7 +22,7 @@ import {
 const dropdownItem =
   "block px-3 py-1.5 text-[13px] font-normal text-gray-700 hover:bg-[#f0f8ff] hover:text-[#12705f] transition-all duration-300";
 const navLink =
-  "flex items-center gap-1 px-5 py-1 text-[16px] leading-5 text-white hover:bg-[#2f3949] transition";
+  "flex items-center gap-1 px-5 py-2 text-[16px] leading-5 text-white hover:bg-[#2f3949] transition";
 
 // Desktop close delay
 const CLOSE_DELAY = 150;

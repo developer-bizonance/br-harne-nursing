@@ -19,56 +19,54 @@ export default function PhilosophyPage() {
     <main className="min-h-screen bg-white">
 
       {/* Page Header */}
-      <section className="bg-white py-10">
-        <div className="max-w-6xl mx-auto px-8 md:px-8">
-
-          <h1 className="flex items-center gap-4 text-3xl md:text-3xl font-bold text-[#263238]">
-            <span className="w-1 h-7 bg-[#151b54] rounded-full" />
+      <section className="bg-white py-6 sm:py-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8">
+          <h1 className="flex items-center gap-3 sm:gap-4 text-2xl sm:text-3xl font-bold text-[#263238]">
+            <span className="w-1 h-6 sm:h-7 bg-[#151b54] rounded-full flex-shrink-0" />
             Philosophy
           </h1>
-
         </div>
       </section>
 
       {/* Main Content */}
-      <section className="max-w-6xl mx-auto px-8 md:px-8 pb-12">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 pb-8 sm:pb-12">
 
         <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
 
           {/* Section Header */}
-          <div className="bg-[#f0f8ff] px-6 md:px-8 py-2">
-            <h2 className="text-xl md:text-2xl font-bold text-[#263238]">
+          <div className="bg-[#f0f8ff] px-4 sm:px-6 md:px-8 py-3 sm:py-2">
+            <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#263238]">
               Philosophy
             </h2>
           </div>
 
           {/* Content */}
-          <div className="p-6 md:p-8">
+          <div className="p-4 sm:p-6 md:p-8">
 
             {/* Introduction */}
-            <div className="mb-7">
-              <h3 className="text-xl font-bold text-[#364152] mb-4 flex items-center gap-3">
-                <span className="w-1 h-7 bg-[#151b54] rounded-full" />
+            <div className="mb-5 sm:mb-7">
+              <h3 className="text-base sm:text-lg md:text-xl font-bold text-[#364152] mb-3 sm:mb-4 flex items-center gap-2 sm:gap-3">
+                <span className="w-1 h-5 sm:h-7 bg-[#151b54] rounded-full flex-shrink-0" />
                 The faculty of the nursing institution believes that:
               </h3>
             </div>
 
             {/* Philosophy Points */}
-            <div className="space-y-4">
+            <div className="space-y-3 sm:space-y-4">
 
               {philosophyPoints.map((point, index) => (
                 <div
                   key={index}
-                  className="flex gap-4 p-4 rounded-lg bg-[#f7faf9] border border-[#e2efec] hover:shadow-sm transition"
+                  className="flex gap-3 sm:gap-4 p-3 sm:p-4 rounded-lg bg-[#f7faf9] border border-[#e2efec] hover:shadow-sm transition"
                 >
 
                   {/* Number */}
-                  <div className="shrink-0 w-6 h-6 rounded-full bg-[#151b54] text-white flex items-center justify-center text-sm font-bold">
+                  <div className="shrink-0 w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#151b54] text-white flex items-center justify-center text-xs sm:text-sm font-bold mt-0.5 sm:mt-0">
                     {index + 1}
                   </div>
 
                   {/* Text */}
-                  <p className="text-gray-600 leading-7 text-[15px]">
+                  <p className="text-gray-600 leading-6 sm:leading-7 text-[14px] sm:text-[15px]">
                     {point}
                   </p>
 

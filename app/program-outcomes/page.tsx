@@ -27,14 +27,14 @@ export default function ProgramOutcomesPage() {
     <main className="min-h-screen bg-white">
 
       {/* ================= PAGE TITLE ================= */}
-      <section className="pt-10 pb-6 mb-4">
-        <div className="max-w-6xl mx-auto px-6 md:px-10 lg:px-12">
+      <section className="pt-6 sm:pt-8 md:pt-10 pb-4 sm:pb-6 mb-2 sm:mb-4">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3 sm:gap-4">
 
-            <div className="w-1.5 h-9 md:h-10 bg-[#151b54] rounded-full" />
+            <div className="w-1 h-6 sm:h-8 md:h-10 bg-[#151b54] rounded-full flex-shrink-0" />
 
-            <h1 className="text-2xl md:text-3xl font-semibold text-gray-900">
+            <h1 className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-900">
               Program Outcomes
             </h1>
 
@@ -45,39 +45,39 @@ export default function ProgramOutcomesPage() {
 
 
       {/* ================= MAIN CONTENT ================= */}
-      <section className="pb-16">
+      <section className="pb-10 sm:pb-12 md:pb-16">
 
-        <div className="max-w-6xl mx-auto px-6 md:px-10 lg:px-12">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
 
 
           {/* ================= GNM ================= */}
-          <section className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden mb-8">
+          <section className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden mb-6 sm:mb-8">
 
             {/* SECTION TITLE */}
-            <div className="bg-[#f0f8ff] px-6 md:px-8 py-5 border-l-4 border-[#151b54]">
+            <div className="bg-[#f0f8ff] px-4 sm:px-6 md:px-8 py-4 sm:py-5 border-l-4 border-[#151b54]">
 
-              <h2 className="text-xl md:text-2xl font-bold text-[#151b54]">
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#151b54]">
                 General Nursing Midwifery (G.N.M)
               </h2>
 
             </div>
 
 
-            <div className="p-6 md:p-8">
+            <div className="p-4 sm:p-6 md:p-8">
 
 
               {/* PROGRAM OUTCOME */}
-              <div className="mb-9">
+              <div className="mb-6 sm:mb-9">
 
-                <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+                <h3 className="text-base sm:text-lg md:text-xl font-bold text-gray-800 mb-3 sm:mb-4 flex items-center gap-2 sm:gap-3">
 
-                  <span className="w-1 h-7 bg-[#151b54] rounded-full" />
+                  <span className="w-1 h-5 sm:h-6 md:h-7 bg-[#151b54] rounded-full flex-shrink-0" />
 
                   Program Outcome
 
                 </h3>
 
-                <p className="text-gray-600 text-[15px] md:text-base leading-7">
+                <p className="text-gray-600 text-sm sm:text-[15px] md:text-base leading-6 sm:leading-7">
                   To impart quality nursing education and prepare competent,
                   caring and compassionate nursing professionals who will
                   adhere to the code of ethics and professional conduct while
@@ -91,36 +91,36 @@ export default function ProgramOutcomesPage() {
               {/* PROGRAM SPECIFIC OUTCOMES */}
               <div>
 
-                <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3 flex items-center gap-3">
+                <h3 className="text-base sm:text-lg md:text-xl font-bold text-gray-800 mb-2 sm:mb-3 flex items-center gap-2 sm:gap-3">
 
-                  <span className="w-1 h-7 bg-[#151b54] rounded-full" />
+                  <span className="w-1 h-5 sm:h-6 md:h-7 bg-[#151b54] rounded-full flex-shrink-0" />
 
                   Program Specific Outcomes
 
                 </h3>
 
 
-                <p className="text-gray-500 text-sm md:text-base mb-6">
+                <p className="text-gray-500 text-xs sm:text-sm md:text-base mb-4 sm:mb-6">
                   On completion of G.N.M Nursing degree programme, the
                   graduates will be able to:
                 </p>
 
 
                 {/* OUTCOME LIST */}
-                <div className="space-y-3">
+                <div className="space-y-2 sm:space-y-3">
 
                   {gnmOutcomes.map((outcome, index) => (
 
                     <div
                       key={index}
-                      className="flex gap-4 p-4 rounded-xl bg-[#f8fafc] border border-gray-100 hover:border-[#dce5f5] hover:shadow-sm transition-all duration-200"
+                      className="flex gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl bg-[#f8fafc] border border-gray-100 hover:border-[#dce5f5] hover:shadow-sm transition-all duration-200"
                     >
 
-                      <div className="flex-shrink-0 w-7 h-7 rounded-full bg-[#151b54] text-white flex items-center justify-center text-xs font-bold mt-0.5">
+                      <div className="flex-shrink-0 w-5 h-5 sm:w-6 sm:h-7 rounded-full bg-[#151b54] text-white flex items-center justify-center text-[10px] sm:text-xs font-bold mt-0.5 sm:mt-0.5">
                         {index + 1}
                       </div>
 
-                      <p className="text-gray-600 text-[15px] md:text-base leading-7">
+                      <p className="text-gray-600 text-sm sm:text-[15px] md:text-base leading-6 sm:leading-7">
                         {outcome}
                       </p>
 
@@ -141,31 +141,31 @@ export default function ProgramOutcomesPage() {
           <section className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
 
             {/* SECTION TITLE */}
-            <div className="bg-[#f0f8ff] px-6 md:px-8 py-5 border-l-4 border-[#151b54]">
+            <div className="bg-[#f0f8ff] px-4 sm:px-6 md:px-8 py-4 sm:py-5 border-l-4 border-[#151b54]">
 
-              <h2 className="text-xl md:text-2xl font-bold text-[#151b54]">
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#151b54]">
                 Post Basic G.N.M
               </h2>
 
             </div>
 
 
-            <div className="p-6 md:p-8">
+            <div className="p-4 sm:p-6 md:p-8">
 
 
               {/* PROGRAM OUTCOME */}
-              <div className="mb-9">
+              <div className="mb-6 sm:mb-9">
 
-                <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+                <h3 className="text-base sm:text-lg md:text-xl font-bold text-gray-800 mb-3 sm:mb-4 flex items-center gap-2 sm:gap-3">
 
-                  <span className="w-1 h-7 bg-[#151b54] rounded-full" />
+                  <span className="w-1 h-5 sm:h-6 md:h-7 bg-[#151b54] rounded-full flex-shrink-0" />
 
                   Program Outcome
 
                 </h3>
 
 
-                <p className="text-gray-600 text-[15px] md:text-base leading-7">
+                <p className="text-gray-600 text-sm sm:text-[15px] md:text-base leading-6 sm:leading-7">
                   To upgrade the diploma nurses to assume responsibility as
                   professional, competent nurses and midwives at basic level
                   in providing promotive, preventive, curative and
@@ -184,36 +184,36 @@ export default function ProgramOutcomesPage() {
               {/* PROGRAM SPECIFIC OUTCOME */}
               <div>
 
-                <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3 flex items-center gap-3">
+                <h3 className="text-base sm:text-lg md:text-xl font-bold text-gray-800 mb-2 sm:mb-3 flex items-center gap-2 sm:gap-3">
 
-                  <span className="w-1 h-7 bg-[#151b54] rounded-full" />
+                  <span className="w-1 h-5 sm:h-6 md:h-7 bg-[#151b54] rounded-full flex-shrink-0" />
 
                   Program Specific Outcome
 
                 </h3>
 
 
-                <p className="text-gray-500 text-sm md:text-base mb-6">
+                <p className="text-gray-500 text-xs sm:text-sm md:text-base mb-4 sm:mb-6">
                   On the completion of post basic GNM degree program the
                   graduates will be able to:
                 </p>
 
 
                 {/* OUTCOME LIST */}
-                <div className="space-y-3">
+                <div className="space-y-2 sm:space-y-3">
 
                   {postBasicOutcomes.map((outcome, index) => (
 
                     <div
                       key={index}
-                      className="flex gap-4 p-4 rounded-xl bg-[#f8fafc] border border-gray-100 hover:border-[#dce5f5] hover:shadow-sm transition-all duration-200"
+                      className="flex gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl bg-[#f8fafc] border border-gray-100 hover:border-[#dce5f5] hover:shadow-sm transition-all duration-200"
                     >
 
-                      <div className="flex-shrink-0 w-7 h-7 rounded-full bg-[#151b54] text-white flex items-center justify-center text-xs font-bold mt-0.5">
+                      <div className="flex-shrink-0 w-5 h-5 sm:w-6 sm:h-7 rounded-full bg-[#151b54] text-white flex items-center justify-center text-[10px] sm:text-xs font-bold mt-0.5 sm:mt-0.5">
                         {index + 1}
                       </div>
 
-                      <p className="text-gray-600 text-[15px] md:text-base leading-7">
+                      <p className="text-gray-600 text-sm sm:text-[15px] md:text-base leading-6 sm:leading-7">
                         {outcome}
                       </p>
 
