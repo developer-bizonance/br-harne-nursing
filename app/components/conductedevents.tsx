@@ -191,7 +191,7 @@ export default function ConductedEvents() {
                           size={18}
                         />
                         <span className="text-sm">{event.date}</span>
-                      </div>
+                      </div>  
 
                       <div className="flex items-center text-gray-600">
                         <FiClock
